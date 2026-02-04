@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Disha Educare Institute | Nashik</title>
+
+<!-- ===== INLINE CSS ===== -->
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#fff;
+    color:#333;
+}
+
+/* ===== HEADER ===== */
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 30px;
+    background:#ff7a00;
+    flex-wrap:wrap;
+}
+
+header img{
+    height:65px;
+}
+
+nav a{
+    color:#fff;
+    margin:0 12px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+/* ===== HERO SECTION ===== */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:70px 8%;
+    gap:30px;
+    animation: fadeUp 1.2s ease;
+}
+
+.hero-text{
+    max-width:550px;
+}
+
+.hero-text h1{
+    font-size:42px;
+    color:#ff7a00;
+    margin-bottom:10px;
+}
+
+.hero-text p{
+    font-size:18px;
+    margin-bottom:15px;
+}
+
+.typing{
+    font-weight:bold;
+    color:#ff7a00;
+    height:25px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 26px;
+    background:#ff7a00;
+    color:#fff;
+    text-decoration:none;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    background:#e66f00;
+    box-shadow:0 8px 20px rgba(255,122,0,0.4);
+}
+
+/* ===== HERO IMAGE ===== */
+.hero-img img{
+    width:280px;
+    max-width:100%;
+    animation: float 3s ease-in-out infinite;
+}
+
+/* ===== INFO SECTION ===== */
+.info{
+    padding:50px 8%;
+    background:#fff7f0;
+    animation: fadeUp 1.2s ease;
+}
+
+.info h2{
+    color:#ff7a00;
+    margin-bottom:20px;
+}
+
+.info ul li{
+    margin:10px 0;
+    list-style:none;
+    background:#fff;
+    padding:12px;
+    border-radius:6px;
+    transition:0.3s;
+}
+
+.info ul li:hover{
+    transform:translateX(8px);
+    box-shadow:0 6px 15px rgba(0,0,0,0.1);
+}
+
+/* ===== FOOTER ===== */
+footer{
+    background:#222;
+    color:#fff;
+    text-align:center;
+    padding:12px;
+    margin-top:30px;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeUp{
+    from{opacity:0; transform:translateY(30px);}
+    to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes float{
+    0%{transform:translateY(0);}
+    50%{transform:translateY(-10px);}
+    100%{transform:translateY(0);}
+}
+
+/* ===== RESPONSIVE ===== */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+
+    nav{
+        margin-top:10px;
+    }
+
+    .hero-text h1{
+        font-size:34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header>
+    <img src="logo.png" alt="Disha Educare Logo">
+    <nav>
+        <a href="#">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- ===== HERO ===== -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Disha Educare Institute, Nashik</h1>
+        <div class="typing"></div>
+        <p>Expert career counselling for 10th, 12th, Engineering & Medical admissions.</p>
+        <a href="#" class="btn">Book Free Counselling</a>
+    </div>
+
+    <div class="hero-img">
+        <img src="banner.png" alt="Counselling Banner">
+    </div>
+</section>
+
+<!-- ===== INFO ===== -->
+<section class="info">
+    <h2>Why Choose Us?</h2>
+    <ul>
+        <li>✔ Career Counselling (10th / 12th)</li>
+        <li>✔ Engineering & Medical Admission Guidance</li>
+        <li>✔ JEE / NEET Counselling</li>
+        <li>✔ Trusted by Students & Parents</li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer>
+    <p>© 2026 Disha Educare Institute, Nashik</p>
+</footer>
+
+<!-- ===== INLINE JS ===== -->
+<script>
+/* ===== TYPING EFFECT ===== */
+const text = "Guiding Students Towards the Right Career";
+let i = 0;
+const typing = document.querySelector(".typing");
+
+function typeEffect(){
+    if(i < text.length){
+        typing.innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeEffect, 80);
+    }
+}
+typeEffect();
+</script>
+
+</body>
+</html>
