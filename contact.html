@@ -1,33 +1,696 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+<meta charset="UTF-8">
+<title>Contact Us | Disha Educare</title>
+<meta name="description" content="Get in touch with Disha Educare for admission guidance and career counselling">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Contact | Disha Educare</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
 <style>
-body{font-family:Arial;margin:0}
-header,footer{background:#ff7a00;color:#fff;padding:15px;text-align:center}
-section{padding:40px;animation:fadeUp 1s}
-.btn{
- display:inline-block;background:#ff7a00;color:#fff;
- padding:12px 20px;text-decoration:none;border-radius:6px
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
 }
-@keyframes fadeUp{from{opacity:0;transform:translateY(20px)}to{opacity:1}}
-a{color:#fff;text-decoration:none;font-weight:bold}
+
+body {
+    background: linear-gradient(135deg, #f9f9ff 0%, #f0f0ff 100%);
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+}
+
+.logo-text h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-text p {
+    color: rgba(255,255,255,0.9);
+    font-size: 14px;
+    margin-top: 2px;
+}
+
+.back-home {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.back-home:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+.contact-hero {
+    background: linear-gradient(rgba(255,122,0,0.9), rgba(255,69,0,0.9)), 
+                url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 80px 6%;
+    margin-bottom: 50px;
+}
+
+.contact-hero h1 {
+    font-size: 48px;
+    margin-bottom: 15px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.contact-hero p {
+    font-size: 20px;
+    max-width: 700px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+/* CONTACT CONTAINER */
+.contact-container {
+    padding: 0 6% 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CONTACT INFO CARDS */
+.contact-info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-bottom: 60px;
+}
+
+.contact-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border-top: 5px solid #ff7a00;
+}
+
+.contact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    border-top-color: #ff4500;
+}
+
+.contact-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 32px;
+    color: white;
+}
+
+.contact-card h3 {
+    color: #ff4500;
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.contact-card p {
+    color: #666;
+    margin-bottom: 20px;
+    font-size: 17px;
+}
+
+.contact-number {
+    font-size: 28px;
+    font-weight: bold;
+    color: #333;
+    margin: 15px 0;
+    display: block;
+}
+
+.contact-btn {
+    display: inline-block;
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    margin-top: 10px;
+}
+
+.contact-btn:hover {
+    background: white;
+    color: #ff4500;
+    border-color: #ff4500;
+    transform: scale(1.05);
+}
+
+/* LOCATION SECTION */
+.location-section {
+    background: white;
+    border-radius: 15px;
+    padding: 40px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    margin-bottom: 60px;
+    text-align: center;
+}
+
+.location-section h2 {
+    color: #ff4500;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.location-section > p {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 30px;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.location-info {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+}
+
+.location-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    color: white;
+}
+
+.map-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    color: white;
+    text-decoration: none;
+    padding: 15px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.map-btn:hover {
+    background: white;
+    color: #ff4500;
+    border-color: #ff4500;
+    transform: scale(1.05);
+}
+
+/* SOCIAL CONNECT SECTION */
+.social-section {
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    color: white;
+    padding: 60px 6%;
+    border-radius: 15px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.social-section h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.social-section p {
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto 40px;
+    opacity: 0.95;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.social-icon-link {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+    transition: all 0.3s ease;
+}
+
+.social-icon-circle {
+    width: 80px;
+    height: 80px;
+    background: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 15px;
+    font-size: 36px;
+    transition: all 0.3s ease;
+}
+
+.social-icon-link:hover .social-icon-circle {
+    transform: translateY(-10px) scale(1.1);
+    background: #ff4500;
+}
+
+.whatsapp-icon .social-icon-circle {
+    color: #25D366;
+}
+.instagram-icon .social-icon-circle {
+    color: #E4405F;
+}
+.youtube-icon .social-icon-circle {
+    color: #FF0000;
+}
+.email-icon .social-icon-circle {
+    color: #EA4335;
+}
+
+.social-icon-link span {
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    padding: 50px 6% 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    color: #ff7a00;
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ff7a00;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-links a:hover {
+    color: #ff7a00;
+    transform: translateX(5px);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #ff7a00;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* FLOATING BUTTONS */
+.floating-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+
+.whatsapp-btn, .call-btn {
+    padding: 14px 22px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.whatsapp-btn {
+    background: #25D366;
+}
+
+.call-btn {
+    background: #ff4500;
+}
+
+.whatsapp-btn:hover, .call-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 4%;
+    }
+    
+    .contact-hero {
+        padding: 60px 4%;
+    }
+    
+    .contact-hero h1 {
+        font-size: 36px;
+    }
+    
+    .contact-container {
+        padding: 0 4% 60px;
+    }
+    
+    .contact-info-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .location-section, .social-section {
+        padding: 30px 20px;
+        margin: 40px 0;
+    }
+    
+    .social-icons {
+        gap: 20px;
+    }
+    
+    .social-icon-circle {
+        width: 70px;
+        height: 70px;
+        font-size: 30px;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+    }
+    
+    .floating-buttons {
+        right: 15px;
+        bottom: 15px;
+    }
+    
+    .whatsapp-btn, .call-btn {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .contact-number {
+        font-size: 22px;
+    }
+    
+    .social-icons {
+        gap: 15px;
+    }
+    
+    .social-icon-circle {
+        width: 60px;
+        height: 60px;
+        font-size: 24px;
+    }
+}
 </style>
 </head>
+
 <body>
 
-<header><a href="index.html">← Home</a></header>
+<header>
+    <div class="logo-container">
+        <a href="index.html">
+            <img class="logo-img" src="logo.png" alt="Disha Educare Logo">
+            <div class="logo-text">
+                <h1>Disha Educare</h1>
+                <p>Your Path to Success</p>
+            </div>
+        </a>
+    </div>
+    <a href="index.html" class="back-home">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+</header>
 
-<section>
- <h1>Contact Us</h1>
- <p>📍 Nashik</p>
- <p>📞 9322149557</p>
- <p>💬 8956090594</p>
- <p>📧 dishaeducare7@gmail.com</p>
- <a class="btn" href="https://wa.me/918956090594">WhatsApp Now</a>
+<section class="contact-hero">
+    <h1>Get In Touch With Us</h1>
+    <p>We're here to help you with all your admission queries and career guidance needs</p>
 </section>
 
-<footer>© Disha Educare Institute</footer>
+<div class="contact-container">
+    <div class="contact-info-grid">
+        <div class="contact-card">
+            <div class="contact-icon">
+                <i class="fas fa-phone-alt"></i>
+            </div>
+            <h3>Call Us Directly</h3>
+            <p>Speak directly with our admission counsellors for personalized guidance</p>
+            <span class="contact-number">9322149557</span>
+            <a href="tel:9322149557" class="contact-btn">
+                <i class="fas fa-phone"></i> Call Now
+            </a>
+        </div>
+        
+        <div class="contact-card">
+            <div class="contact-icon">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <h3>WhatsApp Chat</h3>
+            <p>Get quick responses and share documents via WhatsApp for faster service</p>
+            <span class="contact-number">8956090594</span>
+            <a href="https://wa.me/918956090594" class="contact-btn" target="_blank">
+                <i class="fab fa-whatsapp"></i> WhatsApp Now
+            </a>
+        </div>
+        
+        <div class="contact-card">
+            <div class="contact-icon">
+                <i class="fas fa-envelope"></i>
+            </div>
+            <h3>Email Us</h3>
+            <p>Send detailed queries and documents via email for comprehensive assistance</p>
+            <span class="contact-number">dishaeducare7@gmail.com</span>
+            <a href="mailto:dishaeducare7@gmail.com" class="contact-btn">
+                <i class="fas fa-paper-plane"></i> Send Email
+            </a>
+        </div>
+    </div>
+    
+    <div class="location-section">
+        <h2>Our Location</h2>
+        <p>Visit our office for face-to-face counselling and detailed admission guidance</p>
+        
+        <div class="location-info">
+            <div class="location-icon">
+                <i class="fas fa-map-marker-alt"></i>
+            </div>
+            <div>
+                <h3 style="color:#ff4500;margin-bottom:5px;">Disha Educare Nashik</h3>
+                <p style="color:#666;font-size:17px;">Get personalized admission counselling at our office</p>
+            </div>
+        </div>
+        
+        <a href="https://share.google/KrpHAfMzN1u8dT3vk" class="map-btn" target="_blank">
+            <i class="fas fa-map-marked-alt"></i> Open Google Maps Location
+        </a>
+    </div>
+    
+    <div class="social-section">
+        <h2>Connect With Us</h2>
+        <p>Follow us on social media for updates on admissions, important dates, and educational insights</p>
+        
+        <div class="social-icons">
+            <a href="https://wa.me/918956090594" class="social-icon-link whatsapp-icon" target="_blank">
+                <div class="social-icon-circle">
+                    <i class="fab fa-whatsapp"></i>
+                </div>
+                <span>WhatsApp</span>
+            </a>
+            
+            <a href="https://www.instagram.com/disha.educare" class="social-icon-link instagram-icon" target="_blank">
+                <div class="social-icon-circle">
+                    <i class="fab fa-instagram"></i>
+                </div>
+                <span>Instagram</span>
+            </a>
+            
+            <a href="https://youtube.com/@dishaeducare9322" class="social-icon-link youtube-icon" target="_blank">
+                <div class="social-icon-circle">
+                    <i class="fab fa-youtube"></i>
+                </div>
+                <span>YouTube</span>
+            </a>
+            
+            <a href="mailto:dishaeducare7@gmail.com" class="social-icon-link email-icon">
+                <div class="social-icon-circle">
+                    <i class="fas fa-envelope"></i>
+                </div>
+                <span>Email</span>
+            </a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Disha Educare</h3>
+            <p>Your trusted partner for medical and engineering admissions guidance across India.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/disha.educare" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@dishaeducare9322" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="mailto:dishaeducare7@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:9322149557"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="services.html"><i class="fas fa-star"></i> Services</a>
+                <a href="about.html"><i class="fas fa-info-circle"></i> About Us</a>
+                <a href="#"><i class="fas fa-address-book"></i> Contact Us</a>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <div class="footer-links">
+                <a href="tel:9322149557"><i class="fas fa-phone"></i> 9322149557</a>
+                <a href="tel:8956090594"><i class="fab fa-whatsapp"></i> 8956090594 (WhatsApp)</a>
+                <a href="mailto:dishaeducare7@gmail.com"><i class="fas fa-envelope"></i> dishaeducare7@gmail.com</a>
+                <a href="https://share.google/KrpHAfMzN1u8dT3vk" target="_blank"><i class="fas fa-map-marker-alt"></i> Our Location</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Disha Educare. All Rights Reserved. | Designed with ❤️ for Gaurav</p>
+        <p style="margin-top:10px;font-size:13px;">Contact us today for a free counselling session!</p>
+    </div>
+</footer>
+
+<div class="floating-buttons">
+    <a href="https://wa.me/918956090594" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="tel:9322149557" class="call-btn">
+        <i class="fas fa-phone"></i> Call Now
+    </a>
+</div>
+
 </body>
 </html>
