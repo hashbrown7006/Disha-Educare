@@ -1,27 +1,772 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title>About | Disha Educare</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<title>About Us | Disha Educare</title>
+<meta name="description" content="Learn about Disha Educare - Expert career counselling and admission guidance for medical and engineering students">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
 <style>
-body{font-family:Arial;background:#f9f9ff;margin:0}
-header{background:#ff7a00;color:white;padding:15px;text-align:center}
-section{padding:40px}
-.card{background:white;padding:30px;border-radius:10px;box-shadow:0 10px 20px rgba(0,0,0,.1)}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #f9f9ff 0%, #f0f0ff 100%);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+header {
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-container a {
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo-img {
+    height: 50px;
+    width: 50px;
+    object-fit: contain;
+}
+
+.logo-text h1 {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo-text p {
+    color: rgba(255,255,255,0.9);
+    font-size: 14px;
+    margin-top: 2px;
+}
+
+.back-home {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 16px;
+    padding: 10px 20px;
+    background: rgba(255,255,255,0.15);
+    border-radius: 30px;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.back-home:hover {
+    background: rgba(255,255,255,0.25);
+    transform: translateY(-2px);
+}
+
+/* HERO SECTION */
+.about-hero {
+    background: linear-gradient(rgba(255,122,0,0.9), rgba(255,69,0,0.9)), 
+                url('https://images.unsplash.com/photo-1523050854058-8df90110c9f1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    text-align: center;
+    padding: 100px 6%;
+    margin-bottom: 50px;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+}
+
+.about-hero p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto;
+    opacity: 0.95;
+}
+
+/* ABOUT CONTENT */
+.about-container {
+    padding: 0 6% 80px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* MISSION SECTION */
+.mission-section {
+    background: white;
+    border-radius: 20px;
+    padding: 60px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    margin-bottom: 60px;
+    position: relative;
+    overflow: hidden;
+}
+
+.mission-section::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 8px;
+    background: linear-gradient(90deg, #ff7a00, #ff4500);
+}
+
+.mission-content h2 {
+    color: #ff4500;
+    font-size: 36px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.mission-content h2 i {
+    font-size: 40px;
+}
+
+.mission-content p {
+    color: #555;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+.highlight-box {
+    background: linear-gradient(135deg, rgba(255,122,0,0.1), rgba(255,69,0,0.1));
+    border-left: 5px solid #ff7a00;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 30px 0;
+}
+
+.highlight-box p {
+    color: #333;
+    font-size: 19px;
+    font-weight: 600;
+    margin: 0;
+}
+
+/* TEAM SECTION */
+.team-section {
+    margin-bottom: 80px;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 50px;
+}
+
+.section-title h2 {
+    color: #ff4500;
+    font-size: 36px;
+    margin-bottom: 15px;
+    position: relative;
+    display: inline-block;
+}
+
+.section-title h2::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 4px;
+    background: linear-gradient(90deg, #ff7a00, #ff4500);
+    border-radius: 2px;
+}
+
+.section-title p {
+    color: #666;
+    font-size: 18px;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 40px;
+}
+
+.team-card {
+    background: white;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.08);
+    transition: all 0.4s ease;
+    position: relative;
+}
+
+.team-card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.team-header {
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    padding: 30px;
+    text-align: center;
+    color: white;
+}
+
+.team-icon {
+    width: 100px;
+    height: 100px;
+    background: rgba(255,255,255,0.2);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 20px;
+    font-size: 48px;
+}
+
+.team-header h3 {
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.team-header p {
+    font-size: 18px;
+    opacity: 0.9;
+}
+
+.team-body {
+    padding: 35px 30px;
+}
+
+.team-body ul {
+    list-style: none;
+}
+
+.team-body ul li {
+    padding: 12px 0;
+    color: #555;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid #eee;
+}
+
+.team-body ul li:last-child {
+    border-bottom: none;
+}
+
+.team-body ul li i {
+    color: #ff7a00;
+    font-size: 18px;
+    width: 25px;
+}
+
+/* VALUES SECTION */
+.values-section {
+    margin-bottom: 80px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    background: white;
+    border-radius: 15px;
+    padding: 40px 30px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+    transition: all 0.3s ease;
+    border-top: 5px solid transparent;
+}
+
+.value-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+    border-top-color: #ff7a00;
+}
+
+.value-icon {
+    width: 80px;
+    height: 80px;
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 25px;
+    font-size: 32px;
+    color: white;
+}
+
+.value-card h3 {
+    color: #ff4500;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.value-card p {
+    color: #666;
+    line-height: 1.7;
+}
+
+/* CTA SECTION */
+.cta-section {
+    background: linear-gradient(135deg, #ff7a00, #ff4500);
+    color: white;
+    padding: 70px 6%;
+    border-radius: 20px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.cta-section h2 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+.cta-section p {
+    font-size: 20px;
+    max-width: 800px;
+    margin: 0 auto 40px;
+    opacity: 0.95;
+}
+
+.cta-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    background: white;
+    color: #ff4500;
+    text-decoration: none;
+    padding: 18px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 18px;
+    transition: all 0.3s ease;
+    border: 2px solid white;
+}
+
+.cta-button:hover {
+    background: transparent;
+    color: white;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    background: #222;
+    color: white;
+    padding: 50px 6% 30px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 30px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 250px;
+}
+
+.footer-section h3 {
+    color: #ff7a00;
+    font-size: 20px;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ff7a00;
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.footer-links a {
+    color: #ddd;
+    text-decoration: none;
+    transition: color 0.3s;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-links a:hover {
+    color: #ff7a00;
+    transform: translateX(5px);
+}
+
+.social-links {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 50%;
+    color: white;
+    font-size: 18px;
+    transition: all 0.3s ease;
+}
+
+.social-links a:hover {
+    background: #ff7a00;
+    transform: translateY(-3px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 20px;
+    border-top: 1px solid #444;
+    font-size: 14px;
+    color: #ccc;
+}
+
+/* FLOATING BUTTONS */
+.floating-buttons {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 999;
+}
+
+.whatsapp-btn, .call-btn {
+    padding: 14px 22px;
+    border-radius: 30px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.whatsapp-btn {
+    background: #25D366;
+}
+
+.call-btn {
+    background: #ff4500;
+}
+
+.whatsapp-btn:hover, .call-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 4%;
+    }
+    
+    .about-hero {
+        padding: 70px 4%;
+    }
+    
+    .about-hero h1 {
+        font-size: 36px;
+    }
+    
+    .about-container {
+        padding: 0 4% 60px;
+    }
+    
+    .mission-section {
+        padding: 40px 30px;
+    }
+    
+    .team-grid, .values-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-section {
+        padding: 50px 4%;
+        margin: 40px 4%;
+    }
+    
+    .cta-section h2 {
+        font-size: 30px;
+    }
+    
+    .cta-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-content {
+        flex-direction: column;
+    }
+    
+    .floating-buttons {
+        right: 15px;
+        bottom: 15px;
+    }
+    
+    .whatsapp-btn, .call-btn {
+        padding: 12px 18px;
+        font-size: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero h1 {
+        font-size: 30px;
+    }
+    
+    .mission-content h2 {
+        font-size: 28px;
+    }
+    
+    .section-title h2 {
+        font-size: 30px;
+    }
+    
+    .team-card {
+        margin: 0 10px;
+    }
+}
 </style>
 </head>
+
 <body>
 
-<header><a style="color:white;text-decoration:none" href="index.html">← Home</a></header>
+<header>
+    <div class="logo-container">
+        <a href="index.html">
+            <img class="logo-img" src="logo.png" alt="Disha Educare Logo">
+            <div class="logo-text">
+                <h1>Disha Educare</h1>
+                <p>Your Path to Success</p>
+            </div>
+        </a>
+    </div>
+    <a href="index.html" class="back-home">
+        <i class="fas fa-arrow-left"></i> Back to Home
+    </a>
+</header>
 
-<section>
- <div class="card">
-  <h2>Disha Educare Institute</h2>
-  <p>We guide students for medical & engineering careers.</p>
-  <p><b>Dr. Dhananjay Khanake</b> – Counselling Expert</p>
-  <p><b>Er. Gaurav Suryavanshi</b> – Career Counsellor</p>
- </div>
+<section class="about-hero">
+    <h1>About Disha Educare</h1>
+    <p>Guiding students towards successful careers in medical and engineering fields since inception</p>
 </section>
+
+<div class="about-container">
+    <section class="mission-section">
+        <div class="mission-content">
+            <h2><i class="fas fa-bullseye"></i> Our Mission & Vision</h2>
+            <p>At Disha Educare, we are committed to transforming the dreams of aspiring medical and engineering students into reality. Our mission is to provide comprehensive, personalized, and ethical career guidance that empowers students to make informed decisions about their future.</p>
+            
+            <div class="highlight-box">
+                <p>"We believe every student deserves the right guidance to achieve their academic and career aspirations. Our expertise helps bridge the gap between ambition and achievement."</p>
+            </div>
+            
+            <p>With years of experience in the education sector, we have successfully guided thousands of students towards prestigious medical and engineering colleges across India. Our approach combines deep industry knowledge with personalized attention to each student's unique needs and aspirations.</p>
+        </div>
+    </section>
+    
+    <section class="team-section">
+        <div class="section-title">
+            <h2>Meet Our Expert Team</h2>
+            <p>Our team of experienced professionals is dedicated to providing you with the best possible guidance</p>
+        </div>
+        
+        <div class="team-grid">
+            <div class="team-card">
+                <div class="team-header">
+                    <div class="team-icon">
+                        <i class="fas fa-user-md"></i>
+                    </div>
+                    <h3>Dr. Dhananjay Khanake</h3>
+                    <p>Senior Counselling Expert & Founder</p>
+                </div>
+                <div class="team-body">
+                    <ul>
+                        <li><i class="fas fa-graduation-cap"></i> <strong>Qualification:</strong> BAMS, MD with 5+ years experience</li>
+                        <li><i class="fas fa-trophy"></i> <strong>Expertise:</strong> Medical admissions & career counselling</li>
+                        <li><i class="fas fa-chart-line"></i> <strong>Specialization:</strong> NEET counselling & college selection</li>
+                        <li><i class="fas fa-hands-helping"></i> <strong>Guided:</strong> 2000+ successful medical admissions</li>
+                        <li><i class="fas fa-star"></i> <strong>Focus:</strong> Personalized admission strategies</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="team-card">
+                <div class="team-header">
+                    <div class="team-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Er. Gaurav Suryavanshi</h3>
+                    <p>Career Counsellor & Engineering Expert</p>
+                </div>
+                <div class="team-body">
+                    <ul>
+                        <li><i class="fas fa-graduation-cap"></i> <strong>Qualification:</strong> B.E with 2+ years experience</li>
+                        <li><i class="fas fa-trophy"></i> <strong>Expertise:</strong> Engineering admissions & career planning</li>
+                        <li><i class="fas fa-chart-line"></i> <strong>Specialization:</strong> JEE counselling & branch selection</li>
+                        <li><i class="fas fa-hands-helping"></i> <strong>Guided:</strong> 1500+ successful engineering admissions</li>
+                        <li><i class="fas fa-star"></i> <strong>Focus:</strong> Technical career pathways</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section class="values-section">
+        <div class="section-title">
+            <h2>Our Core Values</h2>
+            <p>The principles that guide our work and define our approach to student counselling</p>
+        </div>
+        
+        <div class="values-grid">
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-handshake"></i>
+                </div>
+                <h3>Trust & Integrity</h3>
+                <p>We maintain complete transparency and honesty in all our interactions, ensuring students and parents receive genuine guidance without any hidden agendas.</p>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3>Student-Centric Approach</h3>
+                <p>Every student is unique. We provide personalized counselling that considers individual strengths, preferences, and career aspirations.</p>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3>Expert Guidance</h3>
+                <p>Our team consists of experienced professionals who stay updated with the latest admission trends, cutoff ranks, and college information.</p>
+            </div>
+            
+            <div class="value-card">
+                <div class="value-icon">
+                    <i class="fas fa-hands-helping"></i>
+                </div>
+                <h3>End-to-End Support</h3>
+                <p>From initial counselling to final admission, we provide complete support including documentation, application process, and follow-ups.</p>
+            </div>
+        </div>
+    </section>
+    
+    <section class="cta-section">
+        <h2>Ready to Shape Your Future?</h2>
+        <p>Join thousands of successful students who have achieved their dreams with our expert guidance. Book your free counselling session today!</p>
+        
+        <div class="cta-buttons">
+            <a href="https://wa.me/918956090594" class="cta-button" target="_blank">
+                <i class="fab fa-whatsapp"></i> Book Free Counselling
+            </a>
+            <a href="tel:9322149557" class="cta-button">
+                <i class="fas fa-phone-alt"></i> Call for Consultation
+            </a>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <div class="footer-content">
+        <div class="footer-section">
+            <h3>Disha Educare</h3>
+            <p>Your trusted partner for medical and engineering admissions guidance across India.</p>
+            <div class="social-links">
+                <a href="https://www.instagram.com/disha.educare" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://youtube.com/@dishaeducare9322" target="_blank"><i class="fab fa-youtube"></i></a>
+                <a href="mailto:dishaeducare7@gmail.com"><i class="fas fa-envelope"></i></a>
+                <a href="tel:9322149557"><i class="fas fa-phone"></i></a>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Quick Links</h3>
+            <div class="footer-links">
+                <a href="index.html"><i class="fas fa-home"></i> Home</a>
+                <a href="services.html"><i class="fas fa-star"></i> Services</a>
+                <a href="#"><i class="fas fa-info-circle"></i> About Us</a>
+                <a href="contact.html"><i class="fas fa-address-book"></i> Contact Us</a>
+            </div>
+        </div>
+        
+        <div class="footer-section">
+            <h3>Contact Info</h3>
+            <div class="footer-links">
+                <a href="tel:9322149557"><i class="fas fa-phone"></i> 9322149557</a>
+                <a href="tel:8956090594"><i class="fab fa-whatsapp"></i> 8956090594 (WhatsApp)</a>
+                <a href="mailto:dishaeducare7@gmail.com"><i class="fas fa-envelope"></i> dishaeducare7@gmail.com</a>
+                <a href="https://share.google/KrpHAfMzN1u8dT3vk" target="_blank"><i class="fas fa-map-marker-alt"></i> Our Location</a>
+            </div>
+        </div>
+    </div>
+    
+    <div class="footer-bottom">
+        <p>&copy; 2026 Disha Educare. All Rights Reserved. | Designed with ❤️ for Gaurav</p>
+        <p style="margin-top:10px;font-size:13px;">Guiding students towards brighter futures since inception</p>
+    </div>
+</footer>
+
+<div class="floating-buttons">
+    <a href="https://wa.me/918956090594" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> WhatsApp
+    </a>
+    <a href="tel:9322149557" class="call-btn">
+        <i class="fas fa-phone"></i> Call Now
+    </a>
+</div>
 
 </body>
 </html>
